@@ -1,16 +1,13 @@
-## Hi there 👋
+### `kiri` // `kirikiri-06`
 
-<!--
-**kirikiri-06/kirikiri-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *present day, present time.*
 
-Here are some ideas to get you started:
+tinkering with **GTA: San Andreas (1.0 US)** and **SA-MP 0.3DL** internals.  
+`.asi` plugins, client-side tweaks, and fixes for things that bug me in-game.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+target   : gta_sa.exe 1.0 US / SA-MP 0.3DL-R1
+focus    : ASI plugins · QoL patches ·  tweaks
+
+![GTA:SA](https://img.shields.io/badge/GTA:SA-1.0_US-222222?style=flat-square)
+![SA-MP](https://img.shields.io/badge/SA--MP-0.3DL-E87722?style=flat-square)
